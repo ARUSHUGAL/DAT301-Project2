@@ -1,0 +1,166 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black}
+\newcommand{\ph}[1]{\textcolor{red}{\textbf{[#1]}}}
+\newcommand{\boxitem}{\ensuremath{\square}\;}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries DAT 301 Project 2: Team Requirements}\\[4pt]
+Phase 1 and Phase 2 tasks, personal deadlines, and push instructions\\[2pt]
+Ana \quad Arush \quad Grayson \quad Ivan \quad Tyler
+\end{center}
+
+\section{Repository access}
+
+Repository: \url{https://github.com/ARUSHUGAL/DAT301-Project2} (private).
+
+Invitations have been sent to these GitHub accounts:
+\texttt{Atlus501}, \texttt{Delta760}, \texttt{tctant}, \texttt{anagy25}. Accept the
+invitation from GitHub or the email, then clone the repository. Do not fork it.
+
+\begin{verbatim}
+git clone https://github.com/ARUSHUGAL/DAT301-Project2.git
+cd DAT301-Project2
+git checkout phase-2
+\end{verbatim}
+
+\texttt{main} is the Phase 1 scaffold. \texttt{phase-2} adds the five analysis sections and the
+report and slide skeletons.
+
+\section{Personal deadlines}
+
+All Phase 1 work is due no later than Friday, November 20. Phase 2 targets November 25.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}llXl@{}}
+\toprule
+Member & Phase 1 deadline & Phase 1 output & Phase 2 target\\
+\midrule
+Ana & Tue, Nov 18 & Cleaning functions and three processed CSV files & Nov 25\\
+Arush & Wed, Nov 19 & Names and emails added; notebook validation & Nov 25\\
+Grayson & Wed, Nov 19 & Figure style note; second-machine review & Nov 25\\
+Ivan & Fri, Nov 20 & Report skeleton, references, data dictionary & Nov 25\\
+Tyler & Fri, Nov 20 & Slide skeleton; clean-clone build check & Nov 25\\
+\bottomrule
+\end{tabularx}
+\caption{Personal deadlines. Do not wait for the group meeting to start.}
+\end{table}
+
+\section{Phase 1 tasks}
+
+\subsection*{Ana: clean the data}
+\begin{itemize}
+\item Implement \texttt{clean\_lab} and \texttt{clean\_weather} in the notebook.
+\item Save \texttt{data/processed/dna\_clean.csv}, \texttt{culture\_clean.csv}, and
+      \texttt{daily\_weather.csv}.
+\item Add a short note in the notebook for every cleaning decision.
+\item Definition of done: the notebook runs from a clean kernel and the three files exist.
+\end{itemize}
+
+\subsection*{Arush: names, emails, validation}
+\begin{itemize}
+\item Replace \ph{ADD SURNAMES}, \ph{ADD EMAILS}, and \ph{ADD DATE} in the LaTeX files.
+\item Run the notebook from a clean kernel.
+\item Check the DNA advisory rate against the Project 1 value. Write the result in the notebook.
+\item Definition of done: no red placeholders remain in the plan documents and the check is
+      visible in the notebook.
+\end{itemize}
+
+\subsection*{Grayson: figure style and review}
+\begin{itemize}
+\item Add a one-page \texttt{docs/figure\_style.tex} with font sizes, colors, and export size.
+\item Run the Phase 1 notebook on a second machine and list any path or package problems.
+\item Definition of done: the style note compiles and the review notes are in the pull request.
+\end{itemize}
+
+\subsection*{Ivan: report skeleton and references}
+\begin{itemize}
+\item Fill the data section and the reference list in \texttt{docs/report.tex}.
+\item Add a data dictionary table with the main columns.
+\item Definition of done: the report compiles and every dataset has a URL and access date.
+\end{itemize}
+
+\subsection*{Tyler: slides and clean clone}
+\begin{itemize}
+\item Add one slide per question to \texttt{docs/slides.tex}, with placeholders for the results.
+\item Clone the repository into a fresh folder and run \texttt{make notebook}.
+\item Definition of done: the slide file compiles and the clean-clone result is in the pull
+      request.
+\end{itemize}
+
+\section{Phase 2 tasks}
+
+Each person owns one question end to end: analysis, one figure, one report section, and one
+2--3 minute presentation segment.
+
+\begin{itemize}
+\item Ana: Q1, beach and region advisory rates, Figure 1.
+\item Arush: Q2, rain categories and lag odds ratios, Figures 2--3.
+\item Grayson: Q3, onshore wind and rain interaction, Figure 4.
+\item Ivan: Q4, culture--DNA agreement, kappa and McNemar, Figure 5.
+\item Tyler: Q5, yearly and monthly patterns, Figure 6, slide draft.
+\end{itemize}
+
+\section{How to push your work}
+
+Do not push directly to \texttt{main} or \texttt{phase-2}. Use a task branch and open a pull
+request.
+
+\begin{verbatim}
+git checkout phase-2
+git pull
+git checkout -b task/your-name
+# edit files
+git add <files>
+git commit -m "Phase 1: your-name task"
+git push -u origin task/your-name
+\end{verbatim}
+
+Open the pull request against \texttt{phase-2}. Put one sentence in the pull request that says
+what you finished and what still needs review. Ask one teammate to review it.
+
+Rules:
+\begin{itemize}
+\item Do not commit the raw data files. They are already in the repository.
+\item Do not commit notebook outputs with errors.
+\item Do not merge your own pull request.
+\item If you are stuck for more than 30 minutes, post the exact error in the group chat.
+\end{itemize}
+
+\section{Checklist}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lXl@{}}
+\toprule
+Member & Task & Done\\
+\midrule
+Ana & Cleaning functions and three CSV files & \boxitem\\
+Arush & Names, emails, and notebook validation & \boxitem\\
+Grayson & Figure style note and second-machine review & \boxitem\\
+Ivan & Report skeleton, references, data dictionary & \boxitem\\
+Tyler & Slide skeleton and clean-clone check & \boxitem\\
+\bottomrule
+\end{tabularx}
+\caption{Phase 1 checklist. Update your row when your pull request is open.}
+\end{table}
+
+\end{document}
