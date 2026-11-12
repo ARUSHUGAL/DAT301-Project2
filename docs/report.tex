@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Is It Safe to Swim?}\\[3pt]
+{\large Bacteria, Rain, and Wind at Chicago Beaches}\\[6pt]
+Ana \quad Arush \quad Grayson \quad Ivan \quad Tyler\\[2pt]
+DAT 301 Project 2, Fall 2026
+\end{center}
+
+\begin{abstract}
+\todo{Arush: write five sentences after the Phase 2 results are in. State the data, the main
+rain finding, the wind result, the method comparison, and one limitation.}
+\end{abstract}
+
+\section{Introduction}
+\todo{Arush: two paragraphs. Why beach advisories matter, what the two lab tests are, and what
+this project adds beyond Project 1.}
+
+\section{Data}
+\todo{Ana: describe both datasets and the cleaning steps. Keep the raw row counts and the final
+test counts. Add the access date.}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lXr@{}}
+\toprule
+Dataset & Contents & Size\\
+\midrule
+Beach Lab Data (\texttt{2ivx-z93u}) & Culture and DNA tests, beach, date, reading, coordinates
+  & 34,967 rows\\
+Beach Weather Stations (\texttt{k7hf-8y75}) & Hourly rain, temperature, wind at three stations
+  & 211,060 rows\\
+\bottomrule
+\end{tabularx}
+\caption{Data sources.}
+\end{table}
+
+\section{Methods}
+\todo{Arush: explain advisory rates and Wilson intervals, the rain lags, the chi-square tests,
+the logistic model, Cohen's kappa, McNemar, and the ROC curve. One short paragraph each.}
+
+\section{Results}
+
+\subsection{Q1: Which beaches are riskiest?}
+\todo{Ana: beach and region rates, Figure 1, one limitation.}
+
+\subsection{Q2: Does rain raise risk?}
+\todo{Arush: rain categories, lag odds ratios, Figures 2 and 3, one limitation.}
+
+\subsection{Q3: Does onshore wind matter?}
+\todo{Grayson: crude rates, the wind-by-rain interaction, Figure 4, one limitation.}
+
+\subsection{Q4: Do the two lab tests agree?}
+\todo{Ivan: the 677 overlapping beach-days, kappa, McNemar, Figure 5, one limitation.}
+
+\subsection{Q5: Has risk changed over time?}
+\todo{Tyler: yearly rates, monthly rates, Figure 6, one limitation.}
+
+\section{Discussion}
+\todo{Ivan: connect the five results. Do not claim that weather replaces the official advisory.}
+
+\section{Limitations}
+\todo{All: list the citywide weather, single grab samples, capped culture readings, the 677-day
+overlap, and the observational model.}
+
+\section{Conclusion}
+\todo{Tyler: three short paragraphs. Answer the five questions and give one practical
+recommendation for a swimmer.}
+
+\section*{References}
+\begin{itemize}
+\item City of Chicago, Beach Lab Data, \url{https://data.cityofchicago.org/d/2ivx-z93u}.
+\item City of Chicago, Beach Weather Stations, \url{https://data.cityofchicago.org/d/k7hf-8y75}.
+\item U.S. EPA, 2012 Recreational Water Quality Criteria, EPA-820-F-12-061.
+\end{itemize}
+
+\appendix
+\section{Data dictionary}
+\todo{Ana: add the cleaned-table columns and their units.}
+
+\end{document}
