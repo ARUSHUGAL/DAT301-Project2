@@ -1,0 +1,143 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black}
+\newcommand{\ph}[1]{\textcolor{red}{\textbf{[#1]}}}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries DAT 301 Project 2: Project Plan}\\[4pt]
+{\large Chicago Beach Water Quality}\\[6pt]
+Ana \quad Arush \quad Grayson \quad Ivan \quad Tyler\\[2pt]
+Fall 2026
+\end{center}
+
+\section{Scope}
+
+This project continues the Chicago beach topic from Project 1. The work is rebuilt in Python
+and extended with confidence intervals, formal tests, a logistic model, and a rain-threshold
+analysis. The project asks five questions:
+
+\begin{enumerate}[label=\textbf{Q\arabic*.}]
+\item Which beaches and regions have the highest advisory rates, and does a beach's typical
+      bacteria level predict how often it is unsafe?
+\item How much does rain in the previous 48 hours raise advisory risk, and when is the effect
+      strongest?
+\item Does onshore wind raise risk, and does it compound with rain?
+\item When culture and DNA tests ran on the same beach-day, did they agree?
+\item Has advisory risk changed across years and within the swim season?
+\end{enumerate}
+
+Phase 1 builds the data pipeline and the working agreement. Phase 2 produces the five analyses,
+the figures, the report draft, and the slide draft.
+
+\section{Data}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lXr@{}}
+\toprule
+Dataset & Contents & Size\\
+\midrule
+Beach Lab Data (\texttt{2ivx-z93u}) & Culture tests 2006--2016; DNA tests 2015--2026;
+  beach, timestamp, readings, coordinates & 34,967 rows\\
+Beach Weather Stations (\texttt{k7hf-8y75}) & Hourly rain, temperature, and wind from three
+  lakefront stations & 211,060 rows\\
+\bottomrule
+\end{tabularx}
+\caption{Data sources, City of Chicago Data Portal.}
+\end{table}
+
+The advisory thresholds are 235 CFU/100\,mL for the culture test and 1,000 CCE/100\,mL for the
+DNA test. The two tests target different organisms, so they are cleaned and analyzed separately.
+
+\section{Deliverables}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lXl@{}}
+\toprule
+Deliverable & File & Phase\\
+\midrule
+Executed notebook & \texttt{analysis/DAT301\_Project2.ipynb} & 1 and 2\\
+HTML export & \texttt{analysis/DAT301\_Project2.html} & 2\\
+Cleaned data & \texttt{data/processed/} & 1\\
+Final report & \texttt{docs/report.pdf} & 2 draft, 3 final\\
+Slides & \texttt{docs/slides.pdf} & 2 draft, 3 final\\
+Project plan and roles & \texttt{docs/project\_plan.pdf}, \texttt{docs/contributions.pdf} & 1\\
+\bottomrule
+\end{tabularx}
+\caption{Deliverables by phase.}
+\end{table}
+
+\section{Roles}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Member & Question & Lead role & Target hours\\
+\midrule
+Ana & Q1 and cleaning & Data steward & 22\\
+Arush & Q2 and model & Analysis and integration & 22\\
+Grayson & Q3 and figures & Visualization & 22\\
+Ivan & Q4 and references & Report editor & 22\\
+Tyler & Q5 and slides & Reproducibility and presentation & 22\\
+\bottomrule
+\end{tabular}
+\caption{Equal 20\% shares. Update the actual hours after each phase.}
+\end{table}
+
+\section{Dates}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lXl@{}}
+\toprule
+Date & Milestone & Owner\\
+\midrule
+Nov 18 & Phase 1 review: data pipeline and notebook & Ana, Arush\\
+Nov 25 & Phase 2 review: analysis, report draft, slide draft & All\\
+Dec 1 or 3 & Group presentation \ph{ADD DATE} & All\\
+Dec 7 & Confidential peer feedback emailed individually & Each member\\
+\bottomrule
+\end{tabularx}
+\caption{Working dates. Attend both presentation days.}
+\end{table}
+
+\section{Known risks}
+
+\begin{itemize}
+\item The Foster wind sensor is stuck from 2021 onward. The pipeline removes those wind values.
+\item Culture readings are capped near 2,420 CFU/100\,mL. Use advisory rates, not means.
+\item The culture and DNA tests overlap on only 677 beach-days. State that limit in the report.
+\item The weather is measured at three stations, not at each beach. Do not overstate spatial
+      precision.
+\end{itemize}
+
+\section{Submission fields still missing}
+
+\begin{itemize}
+\item Full names: \ph{ADD SURNAMES}
+\item ASU emails: \ph{ADD EMAILS}
+\item Presentation date: \ph{ADD DATE}
+\item Actual contribution hours: \ph{UPDATE AFTER EACH PHASE}
+\end{itemize}
+
+\end{document}

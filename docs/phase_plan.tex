@@ -1,0 +1,80 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black}
+\newcommand{\ph}[1]{\textcolor{red}{\textbf{[#1]}}}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries DAT 301 Project 2: Phase 1 and Phase 2 Work Plan}\\[4pt]
+Ana \quad Arush \quad Grayson \quad Ivan \quad Tyler\\[2pt]
+Fall 2026
+\end{center}
+
+\section{Release status}
+
+\begin{itemize}
+\item \texttt{main} is the Phase 1 scaffold: raw data, project plan, contribution matrix, and a
+      notebook that loads the files and contains cleaning stubs.
+\item \texttt{phase-2} is the Phase 2 skeleton: the five question sections, report skeleton, and
+      slide skeleton.
+\item Phase 3, final integration and rehearsal, opens after the Phase 2 review.
+\end{itemize}
+
+Placeholders are marked \texttt{TODO(Name)} in the notebook and \ph{ADD ...} in the LaTeX files.
+Do not delete an owner label until that person has finished the task.
+
+\section{Phase 1: foundation (target November 18)}
+
+\begin{longtable}{@{}p{0.44\textwidth}p{0.14\textwidth}p{0.26\textwidth}p{0.12\textwidth}@{}}
+\toprule
+Task & Owner & Output & Target\\
+\midrule
+Add surnames and ASU emails to the title pages & Arush & Updated \LaTeX{} files & Nov 13\\
+Confirm the group presentation date & Tyler & Date added to plan and slides & Nov 13\\
+Clean the lab file: empty rows, dates, aliases, coordinates, test split & Ana &
+  \texttt{dna\_clean.csv}, \texttt{culture\_clean.csv} & Nov 16\\
+Clean the weather file and build daily rain and wind & Ana &
+  \texttt{daily\_weather.csv} & Nov 17\\
+Validate the DNA advisory rate against Project 1 & Arush & One notebook check & Nov 18\\
+Fill actual Phase 1 hours in the contribution table & All & Updated table & Nov 18\\
+Review the Phase 1 notebook for reproducibility & Grayson & Review notes & Nov 18\\
+\bottomrule
+\end{longtable}
+
+\section{Phase 2: analysis and writing (target November 25)}
+
+\begin{longtable}{@{}p{0.44\textwidth}p{0.14\textwidth}p{0.26\textwidth}p{0.12\textwidth}@{}}
+\toprule
+Task & Owner & Output & Target\\
+\midrule
+Q1: beach and region advisory rates & Ana & Notebook section, Figure 1 & Nov 21\\
+Q2: rain categories and lag odds ratios & Arush & Notebook section, Figures 2--3 & Nov 21\\
+Q3: onshore wind and rain interaction & Grayson & Notebook section, Figure 4 & Nov 22\\
+Q4: culture versus DNA agreement & Ivan & Notebook section, Figure 5 & Nov 23\\
+Q5: yearly and monthly patterns & Tyler & Notebook section, Figure 6 & Nov 24\\
+Write the report sections and references & Ivan & \texttt{report.tex} draft & Nov 25\\
+Build the slide deck & Tyler & \texttt{slides.tex} draft & Nov 25\\
+Cross-review one teammate's section & All & Review notes & Nov 25\\
+\bottomrule
+\end{longtable}
+
+\section{Phase 3: not released yet}
+
+Phase 3 will cover full integration, the 10--12 minute rehearsal, the final repository tag, and
+the confidential peer-feedback forms. It opens after the Phase 2 review.
+
+\end{document}

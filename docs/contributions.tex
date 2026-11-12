@@ -1,0 +1,160 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black}
+\newcommand{\ph}[1]{\textcolor{red}{\textbf{[#1]}}}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries DAT 301 Project 2: Contribution Plan}\\[4pt]
+Ana \quad Arush \quad Grayson \quad Ivan \quad Tyler\\[2pt]
+Fall 2026
+\end{center}
+
+\section{How the work is split}
+
+Each member owns one research question end to end and one team role. The target is 22 hours per
+person, 110 hours total. Phase 1 is data and setup. Phase 2 is analysis, figures, and writing.
+Actual hours go in the table at the end after each phase.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}lllX@{}}
+\toprule
+Member & Question & Role & Phase 1 task\\
+\midrule
+Ana & Q1 & Data steward & Clean lab and weather files; build daily rain and wind\\
+Arush & Q2 & Analysis and integration & Merge the notebook; validate the advisory rate; Q2 setup\\
+Grayson & Q3 & Visualization & Review the Phase 1 notebook; set the figure style\\
+Ivan & Q4 & Report editor & Build the report skeleton and reference list\\
+Tyler & Q5 & Reproducibility and slides & Check the clean-clone build; build the slide skeleton\\
+\bottomrule
+\end{tabularx}
+\caption{Phase 1 ownership.}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}llX@{}}
+\toprule
+Member & Question & Phase 2 task\\
+\midrule
+Ana & Q1 & Beach and region rates, Wilson intervals, Figure 1\\
+Arush & Q2 & Rain categories, lag odds ratios, Figures 2--3\\
+Grayson & Q3 & Onshore wind and rain interaction, Figure 4\\
+Ivan & Q4 & Culture--DNA agreement, kappa, McNemar, Figure 5\\
+Tyler & Q5 & Yearly and monthly patterns, Figure 6, slide draft\\
+\bottomrule
+\end{tabularx}
+\caption{Phase 2 ownership.}
+\end{table}
+
+\section{Hour targets}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lccccc r@{}}
+\toprule
+Phase & Ana & Arush & Grayson & Ivan & Tyler & Total\\
+\midrule
+Setup and data audit        & 3 & 2 & 1 & 2 & 1 & 9\\
+Cleaning pipeline           & 6 & 2 & 1 & 1 & 1 & 11\\
+Question analysis            & 4 & 5 & 4 & 4 & 4 & 21\\
+Figures                     & 1 & 1 & 5 & 1 & 1 & 9\\
+Notebook integration        & 1 & 5 & 1 & 2 & 1 & 10\\
+Report                      & 2 & 1 & 3 & 5 & 3 & 14\\
+Slides and rehearsal        & 1 & 1 & 2 & 1 & 5 & 10\\
+Reproducibility and QA      & 1 & 2 & 1 & 2 & 2 & 8\\
+Meetings and peer feedback  & 1 & 1 & 2 & 2 & 1 & 7\\
+Presentation                & 2 & 2 & 2 & 2 & 3 & 11\\
+\midrule
+\textbf{Target total}       & \textbf{22} & \textbf{22} & \textbf{22} & \textbf{22}
+  & \textbf{22} & \textbf{110}\\
+\bottomrule
+\end{tabular}
+\caption{Target hours. This is a plan, not a claim about work already done.}
+\end{table}
+
+\section{Phase 1 definitions of done}
+
+\paragraph{Ana.} The lab file produces separate DNA and culture tables. The weather file
+produces one daily table with rain, temperature, wind direction, and an onshore flag. Missing
+values and the stuck Foster sensor are documented in the notebook.
+
+\paragraph{Arush.} The notebook runs from a clean kernel. The cleaned DNA advisory rate is
+checked against the Project 1 number, and any difference is explained.
+
+\paragraph{Grayson.} The notebook runs on a second machine. The review notes list any cell that
+depends on a local path or a missing package.
+
+\paragraph{Ivan.} The report skeleton has one section for each question, a reference list, and a
+data dictionary placeholder.
+
+\paragraph{Tyler.} A fresh clone can run the notebook. The slide skeleton has one frame per
+question and one frame for the method comparison.
+
+\section{Phase 2 definitions of done}
+
+Each question owner produces a notebook section, one figure, and a short written interpretation.
+The figure has a title, units, and a sample-size note. The section states one limitation. Ivan
+merges the sections into the report. Tyler builds the slide draft. Every member reviews one
+teammate's section before the November 25 review.
+
+\section{Presentation plan}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}clll@{}}
+\toprule
+Order & Speaker & Segment & Time\\
+\midrule
+1 & Arush & Opening, data, Q2 & 2:20\\
+2 & Ana & Cleaning, Q1 & 2:05\\
+3 & Grayson & Q3 and figures & 2:05\\
+4 & Ivan & Q4 and measurement limits & 2:05\\
+5 & Tyler & Q5, conclusions, close & 2:05\\
+\midrule
+ & & Total & 10:40\\
+\bottomrule
+\end{tabular}
+\caption{Presentation order. Rehearse with a timer before Phase 3.}
+\end{table}
+
+\section{Actual hours}
+
+Fill this in after Phase 1 and again after Phase 2. Do not estimate at the end of the project.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lccc l@{}}
+\toprule
+Member & Phase 1 actual & Phase 2 actual & Total & Notes\\
+\midrule
+Ana & \ph{0} & \ph{0} & \ph{0} & \\
+Arush & \ph{0} & \ph{0} & \ph{0} & \\
+Grayson & \ph{0} & \ph{0} & \ph{0} & \\
+Ivan & \ph{0} & \ph{0} & \ph{0} & \\
+Tyler & \ph{0} & \ph{0} & \ph{0} & \\
+\bottomrule
+\end{tabular}
+\caption{Actual hours, updated at each phase review.}
+\end{table}
+
+\end{document}
