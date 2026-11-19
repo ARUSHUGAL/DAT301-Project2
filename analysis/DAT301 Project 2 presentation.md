@@ -1,6 +1,12 @@
+---
 title: "DAT301 Project 2"
 author: "Arush, Ana, Tyler, Ivan, Grayson"
 date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
 
 ```{css, echo=FALSE}
 /* Headings: maroon text, gold underline on the title */
@@ -15,11 +21,10 @@ a:hover { background: gold; }
 #TOC .list-group-item.active,
 #TOC .list-group-item.active:hover { background: maroon; border-color: maroon; color: gold; }
 
-/* Custom code/output classes (used by the chunk that previously had bg-danger / bg-warning) */
 pre.asu-code   { background: #f5eaea; border-left: 6px solid maroon; }
 pre.asu-output { background: #fff8d6; border-left: 6px solid gold; }
 
-/* Tables (kable, kableExtra, xtable, paged df): maroon header, gold row hover */
+/* Tables: maroon header, gold row hover */
 table thead th { background: maroon; color: gold; }
 table tbody tr:hover { background: gold !important; }
 
@@ -28,8 +33,31 @@ table tbody tr:hover { background: gold !important; }
 ```
 
 ```{r setup, include=FALSE}
-# Load libraries
-library(pandas)
-library(ggplot2)
+# Load R libraries (tidyverse includes ggplot2, dplyr, readr, etc.)
 library(tidyverse)
+```
+
+### Plot 1
+```{r}
+
+```
+
+### Plot 2
+```{r}
+
+```
+
+### Plot 3
+```{r}
+
+```
+
+### Plot 4
+```{r}
+
+```
+
+### Plot 5
+```{r}
+
 ```
